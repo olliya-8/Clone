@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zapier</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body>
+  <div
+    class="flex p-2 item-center relative font-Inter bg-[#1f3121] text-[#fffdf9] justify-center text-[18px] leading-[31px] font-normal tracking-normal">
+    <p>⚡️ New: An AI Copilot. MCP. 32 new AI apps. Discover what 10k+ <u> saw at ZapConnect →</u></p>
+    <button
+      class="absolute right-4 flex items-center justify-center bg-transparent  w-[30px] h-[30px] text-white font-normal">
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+        class="w-6 h-6 text-white">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+      </svg>
+    </button>
+  </div>
+  <!--nav bar-->
+  <div class="flex justify-between items-center w-full h-[60px] bg-[#fbfaf8] px-8">
+    <!-- Logo -->
+    <div class="ml-4">
+      <svg class="atoms-module_block_md4gSrcu" width="104" height="28" viewBox="0 0 244 66" fill="none"
+        xmlns="http://www.w3.org/2000/svg">
+        <path
+          d="M57.1877 45.2253L57.1534 45.1166L78.809 25.2914V15.7391H44.0663V25.2914H64.8181L64.8524 25.3829L43.4084 45.2253V54.7775H79.1579V45.2253H57.1877Z"
+          fill="#201515"></path>
+        <path
+          d="M100.487 14.8297C96.4797 14.8297 93.2136 15.434 90.6892 16.6429C88.3376 17.6963 86.3568 19.4321 85.0036 21.6249C83.7091 23.8321 82.8962 26.2883 82.6184 28.832L93.1602 30.3135C93.5415 28.0674 94.3042 26.4754 95.4482 25.5373C96.7486 24.5562 98.3511 24.0605 99.9783 24.136C102.118 24.136 103.67 24.7079 104.634 25.8519C105.59 26.9959 106.076 28.5803 106.076 30.6681V31.7091H95.9401C90.7807 31.7091 87.0742 32.8531 84.8206 35.1411C82.5669 37.429 81.442 40.4492 81.4458 44.2014C81.4458 48.0452 82.5707 50.9052 84.8206 52.7813C87.0704 54.6574 89.8999 55.5897 93.3089 55.5783C97.5379 55.5783 100.791 54.1235 103.067 51.214C104.412 49.426 105.372 47.3793 105.887 45.2024H106.27L107.723 54.7546H117.275V30.5651C117.275 25.5659 115.958 21.6936 113.323 18.948C110.688 16.2024 106.409 14.8297 100.487 14.8297ZM103.828 44.6475C102.312 45.9116 100.327 46.5408 97.8562 46.5408C95.8199 46.5408 94.4052 46.1843 93.6121 45.4712C93.2256 45.1338 92.9182 44.7155 92.7116 44.246C92.505 43.7764 92.4043 43.2671 92.4166 42.7543C92.3941 42.2706 92.4702 41.7874 92.6403 41.3341C92.8104 40.8808 93.071 40.4668 93.4062 40.1174C93.7687 39.7774 94.1964 39.5145 94.6633 39.3444C95.1303 39.1743 95.6269 39.1006 96.1231 39.1278H106.093V39.7856C106.113 40.7154 105.919 41.6374 105.527 42.4804C105.134 43.3234 104.553 44.0649 103.828 44.6475Z"
+          fill="#201515"></path>
+        <path d="M175.035 15.7391H163.75V54.7833H175.035V15.7391Z" fill="#201515"></path>
+        <path
+          d="M241.666 15.7391C238.478 15.7391 235.965 16.864 234.127 19.1139C232.808 20.7307 231.805 23.1197 231.119 26.2809H230.787L229.311 15.7391H219.673V54.7775H230.959V34.7578C230.959 32.2335 231.55 30.2982 232.732 28.9521C233.914 27.606 236.095 26.933 239.275 26.933H243.559V15.7391H241.666Z"
+          fill="#201515"></path>
+        <path
+          d="M208.473 17.0147C205.839 15.4474 202.515 14.6657 198.504 14.6695C192.189 14.6695 187.247 16.4675 183.678 20.0634C180.108 23.6593 178.324 28.6166 178.324 34.9352C178.233 38.7553 179.067 42.5407 180.755 45.9689C182.3 49.0238 184.706 51.5592 187.676 53.2618C190.665 54.9892 194.221 55.8548 198.344 55.8586C201.909 55.8586 204.887 55.3095 207.278 54.2113C209.526 53.225 211.483 51.6791 212.964 49.7211C214.373 47.7991 215.42 45.6359 216.052 43.3377L206.329 40.615C205.919 42.1094 205.131 43.4728 204.041 44.5732C202.942 45.6714 201.102 46.2206 198.521 46.2206C195.451 46.2206 193.163 45.3416 191.657 43.5837C190.564 42.3139 189.878 40.5006 189.575 38.1498H216.201C216.31 37.0515 216.367 36.1306 216.367 35.387V32.9561C216.431 29.6903 215.757 26.4522 214.394 23.4839C213.118 20.7799 211.054 18.5248 208.473 17.0147ZM198.178 23.9758C202.754 23.9758 205.348 26.2275 205.962 30.731H189.775C190.032 29.2284 190.655 27.8121 191.588 26.607C193.072 24.8491 195.268 23.972 198.178 23.9758Z"
+          fill="#201515"></path>
+        <path
+          d="M169.515 0.00366253C168.666 -0.0252113 167.82 0.116874 167.027 0.421484C166.234 0.726094 165.511 1.187 164.899 1.77682C164.297 2.3723 163.824 3.08658 163.512 3.87431C163.2 4.66204 163.055 5.50601 163.086 6.35275C163.056 7.20497 163.201 8.05433 163.514 8.84781C163.826 9.64129 164.299 10.3619 164.902 10.9646C165.505 11.5673 166.226 12.0392 167.02 12.3509C167.814 12.6626 168.663 12.8074 169.515 12.7762C170.362 12.8082 171.206 12.6635 171.994 12.3514C172.782 12.0392 173.496 11.5664 174.091 10.963C174.682 10.3534 175.142 9.63077 175.446 8.83849C175.75 8.04621 175.89 7.20067 175.859 6.35275C175.898 5.50985 175.761 4.66806 175.456 3.88115C175.151 3.09424 174.686 2.37951 174.09 1.78258C173.493 1.18565 172.779 0.719644 171.992 0.414327C171.206 0.109011 170.364 -0.0288946 169.521 0.00938803L169.515 0.00366253Z"
+          fill="#201515"></path>
+        <path
+          d="M146.201 14.6695C142.357 14.6695 139.268 15.8764 136.935 18.2902C135.207 20.0786 133.939 22.7479 133.131 26.2981H132.771L131.295 15.7563H121.657V66H132.942V45.3054H133.354C133.698 46.6852 134.181 48.0267 134.795 49.3093C135.75 51.3986 137.316 53.1496 139.286 54.3314C141.328 55.446 143.629 56.0005 145.955 55.9387C150.68 55.9387 154.277 54.0988 156.748 50.419C159.219 46.7392 160.455 41.6046 160.455 35.0153C160.455 28.6509 159.259 23.6689 156.869 20.0691C154.478 16.4694 150.922 14.6695 146.201 14.6695ZM147.345 42.9602C146.029 44.8668 143.97 45.8201 141.167 45.8201C140.012 45.8735 138.86 45.6507 137.808 45.1703C136.755 44.6898 135.832 43.9656 135.116 43.0574C133.655 41.2233 132.927 38.7122 132.931 35.5243V34.7807C132.931 31.5432 133.659 29.0646 135.116 27.3448C136.572 25.625 138.59 24.7747 141.167 24.7937C144.02 24.7937 146.092 25.6994 147.385 27.5107C148.678 29.322 149.324 31.8483 149.324 35.0896C149.332 38.4414 148.676 41.065 147.356 42.9602H147.345Z"
+          fill="#201515"></path>
+        <path d="M39.0441 45.2253H0V54.789H39.0441V45.2253Z" fill="#FF4F00"></path>
+      </svg>
+    </div>
+
+    <!-- LEFT NAVBAR -->
+    <nav class="flex items-center space-x-4 text-[16px] text-[#000000] font-Inter">
+      <a href="#products" class="px-2 py-1 hover:bg-gray-100 rounded">Products</a>
+      <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 256 256" xml:space="preserve">
+        <g transform="scale(2.81)">
+          <path
+            d="M90 24.25c0-.896-.342-1.792-1.025-2.475-1.366-1.367-3.583-1.367-4.949 0L45 60.8 5.975 21.775c-1.367-1.367-3.583-1.367-4.95 0-1.366 1.367-1.366 3.583 0 4.95l41.5 41.5c1.366 1.367 3.583 1.367 4.949 0l41.5-41.5c.684-.683 1.025-1.579 1.025-2.475z"
+            fill="black" />
+        </g>
+      </svg>
+
+      <a href="#solutions" class="px-2 py-1 hover:bg-gray-100 rounded">Solutions</a>
+      <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 256 256" xml:space="preserve">
+        <g transform="scale(2.81)">
+          <path
+            d="M90 24.25c0-.896-.342-1.792-1.025-2.475-1.366-1.367-3.583-1.367-4.949 0L45 60.8 5.975 21.775c-1.367-1.367-3.583-1.367-4.95 0-1.366 1.367-1.366 3.583 0 4.95l41.5 41.5c1.366 1.367 3.583 1.367 4.949 0l41.5-41.5c.684-.683 1.025-1.579 1.025-2.475z"
+            fill="black" />
+        </g>
+      </svg>
+
+      <a href="#resources" class="px-2 py-1 hover:bg-gray-100 rounded">Resources</a>
+      <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 256 256" xml:space="preserve">
+        <g transform="scale(2.81)">
+          <path
+            d="M90 24.25c0-.896-.342-1.792-1.025-2.475-1.366-1.367-3.583-1.367-4.949 0L45 60.8 5.975 21.775c-1.367-1.367-3.583-1.367-4.95 0-1.366 1.367-1.366 3.583 0 4.95l41.5 41.5c1.366 1.367 3.583 1.367 4.949 0l41.5-41.5c.684-.683 1.025-1.579 1.025-2.475z"
+            fill="black" />
+        </g>
+      </svg>
+
+      <a href="#enterprise" class="px-2 py-1 hover:bg-gray-100 rounded">Enterprise</a>
+      <a href="#pricing" class="px-2 py-1 hover:bg-gray-100 rounded">Pricing</a>
+    </nav>
+
+    <!-- RIGHT NAVBAR -->
+    <nav class="flex items-center space-x-6">
+      <div class="flex items-center gap-2 hover:bg-gray-100 px-2 py-1 rounded">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"
+          aria-hidden="false" role="img">
+          <path d="M3 11H11V3H3V11ZM5 5H9V9H5V5Z" fill="currentColor"></path>
+          <path d="M3 21H11V13H3V21ZM5 15H9V19H5V15Z" fill="currentColor"></path>
+          <path d="M13 21H21V13H13V21ZM15 15H19V19H15V15Z" fill="currentColor"></path>
+          <path d="M18 6V3H16V6H13V8H16V11H18V8H21V6H18Z" fill="currentColor"></path>
+        </svg>
+        <a href="#">Explore apps</a>
+      </div>
+      <a href="#" class="px-2 py-1 hover:bg-gray-100 rounded">Contact sales</a>
+      <a href="#" class="px-2 py-1 hover:bg-gray-100 rounded">Log in</a>
+    </nav>
+
+    <!-- Sign Up Button -->
+    <button
+      class="text-Inter text-[14px] leading-[24px] font-semibold tracking-normal text-white bg-[#FF4F00] w-[90px] h-[36px] rounded-full hover:bg-orange-700">
+      Sign up
+    </button>
+  </div>
+
+  <!--Hero Section-->
+  <div
+    class="w-[1280px] h-[770px] my-[2px] mx-[35.5px] pt-[150px] pr-[56px] pb-[100px] pl-[60px] border border-gray-400">
+    <img src="zapier.png" class="w-[526px] h-[526px] float-right">
+    <div
+      class="min-w-[640px] text-[16px] mb-[16px] font-Inter leading-[10.8px] font-regular tracking-normal text-[#000000] bg-[#FFFDF9]">
+      Scale AI agents with Zapier
+    </div>
+    <h1 class="text-[60px] text-['Degular Display'] leading-[57.6px] font-medium tracking-normal w-[576px] h-[115px] ">
+      The most connected AI orchestration platform</h1>
+    <p
+      class="w-[400px] h-[43px] font-[Inter] text-[20px] font-regular leading-[-0.18px] text-[#000000] bg-[#FFFDF9] mt-[90px] mr-0 mb-0 ml-0">
+      Build and ship AI workflows in minutes—no IT bottlenecks, no complexity. Just results.</p>
+    <div class="flex flex-row gap-4">
+      <button
+        class="font-Inter text-[18px] py-[10px] px-[30px] bg-[#FF4F00] mt-[80px] w-[224.97px] h-[48px] rounded-[4px] text-[#FFFEFB] hover:bg-orange-700">Start
+        free with email</button>
+      <button
+        class="font-Inter text-[18px] py-[10px] px-[30px] bg-[#FFFEFB] mt-[80px] w-[274.81px] h-[48px] border border-black rounded-[4px] text-black hover:border-gray-200 flex items-center justify-center space-x-2 transition">
+        <span class="material-symbols-outlined text-[22px]">
+          <svg width="20" height="21" viewBox="0 0 20 21" fill="none" xmlns="http://www.w3.org/2000/svg" class="">
+            <path
+              d="M10.2041 8.34882V12.3006H15.6958C15.4546 13.5715 14.731 14.6476 13.6456 15.3712L16.9573 17.9408C18.8868 16.1597 20 13.5437 20 10.4361C20 9.71257 19.9351 9.01677 19.8145 8.34892L10.2041 8.34882Z"
+              fill="#4285F4" class=""></path>
+            <path
+              d="M4.48548 12.1463L3.73857 12.7181L1.09473 14.7774C2.77377 18.1077 6.21509 20.4083 10.2039 20.4083C12.959 20.4083 15.2688 19.4992 16.9572 17.9408L13.6455 15.3712C12.7364 15.9834 11.5768 16.3545 10.2039 16.3545C7.55088 16.3545 5.29677 14.5641 4.48966 12.1522L4.48548 12.1463Z"
+              fill="#34A853"></path>
+            <path
+              d="M1.09454 5.63083C0.398843 7.00369 0 8.55289 0 10.2041C0 11.8553 0.398843 13.4045 1.09454 14.7773C1.09454 14.7865 4.4898 12.1428 4.4898 12.1428C4.28571 11.5306 4.16509 10.8812 4.16509 10.204C4.16509 9.5267 4.28571 8.87739 4.4898 8.26514L1.09454 5.63083Z"
+              fill="#FBBC05"></path>
+            <path
+              d="M10.2042 4.0631C11.707 4.0631 13.0428 4.58257 14.1096 5.58444L17.0316 2.66238C15.2598 1.01119 12.9593 0 10.2042 0C6.2153 0 2.77377 2.29129 1.09473 5.63083L4.48987 8.26536C5.29688 5.85345 7.5511 4.0631 10.2042 4.0631Z"
+              fill="#EA4335"></path>
+          </svg>
+        </span>
+        <span>Start free with Google</span>
+      </button>
+
+    </div>
+    <div class="flex items-center justify-center mt-[14%]">
+      <span
+        class="w-[10px] h-[10px] rounded-full bg-orange-600 mr-[6px] animate-pulse shadow-[0_0_12px_5px_rgba(234,88,12,0.9)]"></span>
+      <h2 class="w-[332.47px] h-[17.5px] text-[15px] font-Inter mt-[8px] ml-[0px]">
+        Your complete toolkit for AI automation
+      </h2>
+    </div>
+  </div>
+  <!--AAI buttons-->
+  <div
+    class="w-[1280px] h-auto bg-[#FFFDF9] border border-gray-400 mx-[35.5px] pr-[56px] pl-[60px] flex justify-center">
+    <button
+      class="w-[124px] h-[41px] text-[#000000] text-[14px] bg-[#FFFDF9] py-[12px] px-[16px] border border-gray-400 hover:border-b-[2px] hover:border-gray-400">AI
+      Workflows</button>
+    <button
+      class="w-[97px] h-[41px] text-[#000000] text-[14px] bg-[#FFFDF9] py-[12px] px-[16px] border border-gray-400 hover:border-b-[2px] hover:border-gray-400">AI
+      Agents</button>
+    <button
+      class="w-[110px] h-[41px] text-[#000000] text-[14px] bg-[#FFFDF9] py-[12px] px-[16px] border border-gray-400 hover:border-b-[2px] hover:border-gray-400">AI
+      Chatbots</button>
+    <button
+      class="w-[76px] h-[41px] text-[#000000] text-[14px] bg-[#FFFDF9] py-[12px] px-[16px] border border-gray-400 hover:border-b-[2px] hover:border-gray-400">Tables</button>
+    <button
+      class="w-[100px] h-[41px] text-[#000000] text-[14px] bg-[#FFFDF9] py-[12px] px-[16px] border border-gray-400 hover:border-b-[2px] hover:border-gray-400">Interfaces</button>
+    <button
+      class="w-[80px] h-[41px] text-[#000000] text-[14px] bg-[#FFFDF9] py-[12px] px-[16px] border border-gray-400 hover:border-b-[2px] hover:border-gray-400">Canvas</button>
+    <button
+      class="w-[102px] h-[41px] text-[#000000] text-[14px] bg-[#FFFDF9] py-[12px] px-[16px] border border-gray-400 hover:border-b-[2px] hover:border-gray-400">Enterprise</button>
+    <button
+      class="w-[99px] h-[41px] text-[#000000] text-[14px] bg-[#FFFDF9] py-[12px] px-[16px] border border-gray-400 hover:border-b-[2px] hover:border-gray-400">Functions</button>
+    <button
+      class="w-[110px] h-[41px] text-[#000000] text-[14px] bg-[#FFFDF9] py-[12px] px-[16px] border border-gray-400 hover:border-b-[2px] hover:border-gray-400">8,000
+      apps</button>
+  </div>
+  <!--Video div-->
+  <div class="w-[1280px] h-[698.8px] py-[80px] px-[160px]">
+    <video src="zapier.video.webm" controls></video>
+    <!-- <iframe src="https://www.youtube.com/watch?v=mGN9-FPsX9o" frameborder="0"></iframe> -->
+  </div>
+  <!--cards-->
+  <div class="w-[1280px] h-[353.3px] border border-gray-400 my-[2px] mt-[10%] flex">
+    <div class="w-[421px] h-full border border-gray-400 pl-[3%]">
+      <span class="pt-8 px-10 pb-12 text-orange-600">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" size="24"
+          class="zapier-zinnia-icons__icon__8f1EW1A1" aria-hidden="false" role="img" data-name="miscBoltAlt"
+          data-block="false" data-pointer-events="true" data-animate-fill="true" style="--color:#ff4f00">
+          <path d="M11 12H7.74996L13 5.75V12H16.25L11 18.25V16H8.99996V23.75L20.54 10H15V0.25L3.45996 14H11V12Z"
+            fill="currentColor"></path>
+        </svg></span>
+      <h3 class="text-[#201515] font-semibold tracking-tighter w-[359px] h-[49px] font-Inter text-[24px] bg-[#FFFEFB]">
+        AI Workflows</h3>
+      <p class="text-[#201515] font-regular tracking-tighter w-[359px] h-[49px] font-Inter text-[18px] bg-[#FFFEFB]">
+        Automate advanced workflows with the full building power of Zapier.</p>
+      <button
+        class="hover:bg-orange-700 text-white bg-[#FF4F00] leading-[18px] text-[18px] font-Inter w-[236px] h-[48px] rounded-[4px] mt-[15%] ml-[10%]">Explore
+        AI Workflows</button>
+    </div>
+    <div
+      class="w-[791.27px] h-[17.5px] font-Inter text-[14px] leading-[17.5px] font-medium text-[#201515] bg-[#FFFDF9] pl-[2%] pt-[2%]">
+      <b>GET STARTED FAST WITH PRE-BUILT TEMPLATES</b>
+
+      <div class="w-[380px] h-[192px] border border-gray-400 hover:border-black rounded mt-[3%] relative">
+        <span
+          class="w-[300px] h-[48px] font-Inter text-[20px] leading-[normal] text-[#201515] font-semibold tracking-[-0.2px] pt-[6%] pl-[6%] block">
+          Let AI handle your IT <br> support tickets
+        </span>
+
+        <!-- img1 -->
+        <div class="absolute top-[10%] right-[6%] w-[40px] h-[40px] border border-gray-400 rounded mt-[30%] mr-[75%]">
+          <img src="assets/1assets.png" class="w-[30px] h-[30px] pt-[20%] pl-[10%]" />
+        </div>
+        <div class="absolute top-[10%] right-[6%] w-[40px] h-[40px] border border-gray-400 rounded mt-[30%] mr-[62%]">
+          <img src="assets/2assets.png" class="w-[30px] h-[30px] pt-[20%] pl-[10%]" />
+        </div>
+        <div class="absolute top-[10%] right-[6%] w-[40px] h-[40px] border border-gray-400 rounded mt-[30%] mr-[49%]">
+          <img src="assets/3assets.png" class="w-[30px] h-[30px] pt-[20%] pl-[10%]" />
+        </div>
+      </div>
+    </div>
+
+    <!--2 div-->
+    <div class="w-[380px] h-[192px] border border-gray-400 hover:border-black rounded mt-[4%] mr-[10%] relative">
+      <span
+        class="w-[330px] h-[48px] font-Inter text-[20px] text-[#201515] font-semibold tracking-[-0.2px] pt-[9%] pl-[5%] block">
+        Turn sales calls into coaching moment
+      </span>
+
+
+      <div class="absolute top-[60%] right-[25%] w-[40px] h-[40px] border border-gray-400 rounded">
+        <img src="assets/4assets.png" class="w-[35px] h-[35px] pt-[20%] pl-[10%] p-0" />
+      </div>
+
+      <div class="absolute top-[60%] right-[10%] w-[40px] h-[40px] border border-gray-400 rounded">
+        <img src="assets/2assets.png" class="w-[30px] h-[30px] pt-[20%] pl-[10%]" />
+      </div>
+    </div>
+
+    <!--transition card-->
+
+  </div>
+
+  <div class="w-[1300px] h-[1370px] bg-[#FFFDF9] px-12 py-16 mt-[5%] border border-[#FFFDF9]">
+    <div class="flex items-center gap-2 mb-8">
+      <div class="bg-[#FF4F00] w-[18px] h-[5px]"></div>
+      <span class="text-[#36342E] text-sm uppercase tracking-wide font-medium">CUSTOMER STORIES</span>
+    </div>
+
+    <h1 class="text-[80px] leading-[72px] font-['Degular Display'] tracking-tight text-[#2D2E2E] mb-6 max-w-[900px]">
+      For the Fortune 500<br>and first-time founders
+    </h1>
+
+
+    <p class="text-[20px] text-[#36342E] mb-16 max-w-[800px] font-[Inter] leading-[24px]">
+      Teams use Zapier in boardrooms, spare rooms, and rooms where AI has ROI.
+    </p>
+
+    <!-- Main content-->
+    <div class="grid grid-cols-2 gap-8 max-w-[1400px] border border-gray-400">
+      <div class="bg-white rounded-lg p-12 shadow-sm">
+        <img src="assets/toyota.avif" alt="Toyota logo" class="mb-6 w-[150px] h-[30px]">
+
+        <svg class="w-8 h-8 mb-6" viewBox="0 0 20 16" fill="none">
+          <path
+            d="M15.2229 0H19.2L15.168 8.09256H19.2V16H10.9989V8.09256L15.2229 0ZM4.19657 0H8.20114L4.14171 8.09256H8.20114V16H0V8.09256L4.19657 0Z"
+            fill="#36342E" />
+        </svg>
+
+        <p class="text-[38px] leading-normal text-[#36342E] font-light tracking-[-1.6px] font-['GT Alpina'] mb-4">
+          With Agents, I’m getting insights I didn’t even know to look for. They flag when something’s off, answer
+          questions in plain language, and save me hours every week.
+        </p>
+
+        <div class="flex items-center gap-2 text-[#36342E] text-[16px] font-Inter mb-10 mt-[10%]">
+          <span>— Spencer Siviglia, Director of Operations at Toyota of Orlando</span>
+        </div>
+
+        <div class="flex gap-8 px-5 py-6 border-b border-[#C5C0B1] lg:gap-24 lg:px-10 lg:py-8 border border-gray-400">
+          <div class="flex flex-col items-start w-[142px] h-[49px]">
+            <p class="font-Inter text-[#FF4F00] font-semibold text-[48px] leading-none">30,000+</p>
+            <p class="text-[#201515] text-sm pt-[8%]">lead records managed</p>
+          </div>
+          <div class="flex flex-col items-start">
+            <p class="font-Inter text-[#FF4F00] font-semibold text-[48px] leading-none">20+</p>
+            <p class="text-[#201515] pt-[8%] text-sm">hours saved weekly</p>
+          </div>
+        </div>
+
+        <div
+          class="flex items-center gap-4 text-[#36342E] text-[20px] font-normal tracking-[-0.2px] px-5 py-3 lg:px-10 lg:py-5 transition-colors duration-200 ease-in-out">
+          <a href="https://zapier.com/customer-stories/toyota-orlando"
+            class="flex items-center gap-3 group transition-all duration-200 ease-in-out">
+            <svg width="38" height="38" viewBox="0 0 38 38" xmlns="http://www.w3.org/2000/svg"
+              class="transition-all duration-200 ease-in-out">
+              <circle cx="18.8694" cy="18.8694" r="18.3694"
+                class="stroke-[#201515] fill-[#F8F4F0] group-hover:stroke-[#FF4F00] transition-all duration-200 ease-in-out" />
+              <path
+                d="M19.9097 28.4535L18.6574 27.2117L26.0442 19.8355H7.57715V18.0525H26.0442L18.6574 10.6763L19.9097 9.43457L29.4192 18.944L19.9097 28.4535Z"
+                class="fill-[#201515] group-hover:fill-[#FF4F00] transition-all duration-200 ease-in-out" />
+            </svg>
+            <span class="transition-colors duration-200 ease-in-out group-hover:text-[#FF4F00]">Read full story</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Right Column -->
+      <div class="flex justify-center items-center">
+        <img src="assets/assets0.png" alt="Toyota team" class="rounded-lg shadow-sm max-w-full h-auto">
+      </div>
+    </div>
+    <div class="flex justify-center mt-10">
+      <button
+        class="bg-[#FF4F00] w-[283px] h-[48px] font-semibold text-white font-Inter text-[18px] px-6 py-3 rounded-[4px] hover:bg-orange-700">
+        See more customer stories
+      </button>
+    </div>
+
+  </div>
+  </div>
+  <!--BLACK BOX-->
+<div class="w-[1352px] h-[2050px] bg-[#201515] flex flex-col pt-[120px] pl-[100px]">
+  <!-- Row 1: Orange box + small text -->
+  <div class="flex items-center gap-3">
+    <div class="w-[18px] h-[8px] bg-[#FF4F00]"></div>
+    <p class="font-Inter text-[12px] font-light leading-normal text-white tracking-[1px]">
+      SCALE AI THE EASY WAY
+    </p>
+  </div>
+
+  <!-- Row 2: Heading -->
+  <h1 class="mt-2 w-[1182px] text-[#F8F4F0] text-[80px] font-['Degular_Display'] font-light">
+    No AI hype here. Just results.
+  </h1>
+</div>
+
+
+
+
+
+
+</body>
+
+</html>
